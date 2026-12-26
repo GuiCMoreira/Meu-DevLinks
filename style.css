@@ -52,7 +52,10 @@ body * {
 #profile img {
   display: block;
   width: 112px;
+  height: 112px;
   margin: auto;
+  border: 2px solid var(--stroke-color);
+  border-radius: 50%;
 }
 
 #profile h1 {
